@@ -4,7 +4,7 @@ A content blocker you can't switch off in a weak moment.
 
 Bulwark filters adult content across your whole PC, and it has no off switch. To turn it off you start a countdown (72 hours unless you choose otherwise) and wait it out. No password, no support line, no shortcut. By the time the countdown ends, the urge that started it has usually passed.
 
-**[Download the latest release](https://github.com/lukasaurus/bulwark-releases/releases/latest)** · Windows 10 and 11, 64-bit · Free
+**[Download the latest release](https://github.com/lukasaurus/bulwark-releases/releases/latest)** · Windows 10 and 11, 64-bit · Works with Edge and Chrome · Free
 
 ## Why another blocker
 
@@ -21,7 +21,7 @@ Underneath:
 
 - **DNS filter for the whole PC**: about 790,000 adult, torrent and proxy domains, with Cloudflare's family filter behind it. Apps are covered, not just the browser.
 - **Firewall rules** (Windows Filtering Platform): other DNS servers, encrypted DNS, VPN ports and Tor are blocked.
-- **Locked-down browser**: Edge only gets internet while the Bulwark extension runs in it. Keyword blocking on addresses and page titles, forced SafeSearch, no InPrivate. Other browsers are closed on start.
+- **Locked-down browser**: Edge and Chrome only get internet while the Bulwark extension runs in them. Keyword blocking on addresses and page titles, forced SafeSearch, no InPrivate/Incognito. Other browsers are closed on start.
 - **App blocks**: VPN, proxy and torrent apps, Steam games flagged Adult Only, and anything you add.
 - **Self-protection**: a protected service with watchdog tasks. While it's on, System Restore and the Shift+Restart recovery menu are off.
 
@@ -36,8 +36,10 @@ Not blocked: YouTube, Google Drive, OneDrive, Dropbox, Steam itself, and ordinar
 1. Download `Bulwark-Windows-<version>.zip` from [Releases](https://github.com/lukasaurus/bulwark-releases/releases) and extract it.
 2. Double-click `bulwark-setup.exe` and allow it to run as administrator. If SmartScreen warns, choose **More info → Run anyway** (the app isn't code-signed yet).
 3. Choose a countdown length and type `INSTALL`. Bulwark installs switched **off**.
-4. In Edge, go to `edge://extensions`, switch on **Developer mode**, click **Load unpacked** and choose `C:\Program Files\Bulwark\extension`.
+4. Go to `edge://extensions` (Edge) or `chrome://extensions` (Chrome), switch on **Developer mode**, click **Load unpacked** and choose `C:\Program Files\Bulwark\extension`. Do this in each browser you use.
 5. Open Bulwark from the system tray and press **Turn on Bulwark**.
+
+Using Chrome? Install it **before** Bulwark: Bulwark sets up the browsers it finds at install time, and closes any browser added later.
 
 To uninstall: start the countdown, wait for it, press Disable, then Uninstall during the window.
 
