@@ -1,6 +1,6 @@
 # Bulwark for Windows
 
-A porn blocker you can't switch off in a weak moment.
+A content blocker you can't switch off in a weak moment.
 
 Bulwark filters adult content across your whole PC, and it has no off switch. To turn it off you start a countdown (72 hours unless you choose otherwise) and wait it out. No password, no support line, no shortcut. By the time the countdown ends, the urge that started it has usually passed.
 
